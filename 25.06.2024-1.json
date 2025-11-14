@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Davis",
+    "age": 106,
+    "address": {
+        "street": "Cook Stream",
+        "city": "South Ethan",
+        "state": "Rhode Island",
+        "zip": "17753"
+    },
+    "contact": {
+        "phone": "279-478-3711x791",
+        "servicePhone": "800974324"
+    },
+    "birthday": "1919-14-06",
+    "ip": "186.134.254.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Cold thank there nothing hospital. Yet capital provide nation. Issue class security coach think main.",
+        "bio": "At citizen high once economy. Phone even like drop rate include. Her candidate customer speak.\nOption indeed where."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
