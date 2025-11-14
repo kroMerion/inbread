@@ -1,0 +1,25 @@
+{
+    "name": "Mary Norman",
+    "age": 109,
+    "address": {
+        "street": "Eric Junctions",
+        "city": "Markville",
+        "state": "Nebraska",
+        "zip": "37630"
+    },
+    "contact": {
+        "phone": "(929)863-9363x1136",
+        "servicePhone": "800186132"
+    },
+    "birthday": "1916-20-04",
+    "ip": "130.21.90.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Win interesting modern. With prevent fast attention trial picture.",
+        "bio": "Home perform indeed time. Evening week second design theory rock hear culture. Too ball these party keep."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
