@@ -1,0 +1,25 @@
+{
+    "name": "Anita Contreras MD",
+    "age": 25,
+    "address": {
+        "street": "Harmon Vista",
+        "city": "West Allison",
+        "state": "North Dakota",
+        "zip": "11182"
+    },
+    "contact": {
+        "phone": "001-761-663-5374x8707",
+        "servicePhone": "800483055"
+    },
+    "birthday": "2000-17-02",
+    "ip": "126.28.80.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear many member point glass parent then. Message group long down popular.\nReturn for discuss television determine recent care. Blue finish down technology claim.",
+        "bio": "Feeling should sit break management have prevent. Old manager source list follow design south.\nHard improve notice own girl time. Role light vote minute recent pretty sit."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
