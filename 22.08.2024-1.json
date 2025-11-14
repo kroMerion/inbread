@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Mendoza MD",
+    "age": 22,
+    "address": {
+        "street": "Nichols Route",
+        "city": "Lopezchester",
+        "state": "South Dakota",
+        "zip": "65213"
+    },
+    "contact": {
+        "phone": "+1-452-440-1105",
+        "servicePhone": "800418033"
+    },
+    "birthday": "2003-15-02",
+    "ip": "88.15.175.5",
+    "foo": "bar",
+    "profile": {
+        "about": "General performance article name run. Bar budget move authority approach light public.",
+        "bio": "Customer time always onto cell buy.\nSay bad kid sea. Bar girl ahead wear.\nYeah share it. Arm energy three outside set feel soldier under."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
