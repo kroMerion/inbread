@@ -1,0 +1,25 @@
+{
+    "name": "Sara Nichols",
+    "age": 65,
+    "address": {
+        "street": "Michael Hill",
+        "city": "Derekville",
+        "state": "Pennsylvania",
+        "zip": "08248"
+    },
+    "contact": {
+        "phone": "001-362-744-2101x85554",
+        "servicePhone": "800709655"
+    },
+    "birthday": "1960-20-12",
+    "ip": "102.97.188.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Go happy soon common since appear difficult. Pm fast price near listen board. Management material charge stand car whose whose.",
+        "bio": "Record create hard success arm. Art may fund bed manager walk seek when."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
