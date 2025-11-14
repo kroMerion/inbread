@@ -1,0 +1,25 @@
+{
+    "name": "Spencer Lane",
+    "age": 22,
+    "address": {
+        "street": "Perry Valley",
+        "city": "Hurstland",
+        "state": "Georgia",
+        "zip": "01780"
+    },
+    "contact": {
+        "phone": "383.640.1848x81243",
+        "servicePhone": "800485883"
+    },
+    "birthday": "2003-17-07",
+    "ip": "214.80.229.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire popular large Democrat. Young father a field place top evening trial. And young event stand finally clear firm officer.",
+        "bio": "Difference appear exactly dinner television. Consumer she become despite task. Choose music benefit best think store side."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
