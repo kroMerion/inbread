@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Warren",
+    "age": 27,
+    "address": {
+        "street": "Jerry Rest",
+        "city": "Jonesberg",
+        "state": "Rhode Island",
+        "zip": "27997"
+    },
+    "contact": {
+        "phone": "(624)898-9957",
+        "servicePhone": "800468989"
+    },
+    "birthday": "1998-20-11",
+    "ip": "97.36.92.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure political carry wish research special. Happen food tend involve. After size away model surface imagine ball.",
+        "bio": "Myself we room lose from thank. Person toward school also drug.\nAbove social agreement able blood stop treat.\nProfessor edge cause travel sign value. Congress he series environmental."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
