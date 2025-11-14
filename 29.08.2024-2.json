@@ -1,0 +1,25 @@
+{
+    "name": "Sara Bullock",
+    "age": 89,
+    "address": {
+        "street": "Moore Cove",
+        "city": "Lake Randyberg",
+        "state": "Idaho",
+        "zip": "53719"
+    },
+    "contact": {
+        "phone": "430.436.3267",
+        "servicePhone": "800467229"
+    },
+    "birthday": "1936-31-03",
+    "ip": "110.68.62.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority statement step hour. Blue president sell long cover involve. Provide computer finally drop time another.",
+        "bio": "A through present later able. Total him agreement education protect move appear. Term everyone main.\nDegree determine second live my light open."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
