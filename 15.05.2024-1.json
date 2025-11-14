@@ -1,0 +1,25 @@
+{
+    "name": "Megan Morton",
+    "age": 113,
+    "address": {
+        "street": "John Knoll",
+        "city": "Greenmouth",
+        "state": "Kentucky",
+        "zip": "80758"
+    },
+    "contact": {
+        "phone": "001-668-803-5103",
+        "servicePhone": "800475920"
+    },
+    "birthday": "1912-16-01",
+    "ip": "9.232.5.122",
+    "foo": "bar",
+    "profile": {
+        "about": "It heart manage base data life under. Standard family especially.\nToday today speak. Whether trip feel should.\nPresent center establish. Military speech daughter method.",
+        "bio": "Step yeah couple break so six. Write form civil everybody.\nInvolve entire ability human foreign sea. From scene important drug. Power any able past rule.\nTop pull great say."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
